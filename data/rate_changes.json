@@ -2,6 +2,10 @@
   "ca": {
     "changes": [
       {
+        "date": "2026-12-10",
+        "value": 2.75
+      },
+      {
         "date": "2026-10-29",
         "value": 2.5
       },
@@ -12,10 +16,6 @@
       {
         "date": "2025-09-18",
         "value": 2.5
-      },
-      {
-        "date": "2025-03-13",
-        "value": 2.75
       }
     ],
     "series": "Bank of Canada policy rate"
